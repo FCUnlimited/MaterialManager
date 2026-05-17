@@ -1,0 +1,34 @@
+ | Reference                            | Version  | License Type       | License                                           | 
+ | ------------------------------------ | -------- | ------------------ | ------------------------------------------------- | 
+ | Avalonia                             | 12.0.3   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Android                     | 12.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Browser                     | 12.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Controls.DataGrid           | 12.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Desktop                     | 12.0.3   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Fonts.Inter                 | 12.0.3   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Avalonia.Themes.Fluent               | 12.0.3   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | bodong.Avalonia.PropertyGrid         | 12.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | bodong.PropertyModels                | 12.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | coverlet.collector                   | 6.0.4    | MIT                | https://licenses.nuget.org/MIT                    | 
+ | coverlet.collector                   | 10.0.0   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | DialogHost.Avalonia                  | 0.12.2   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | DynamicData                          | 9.4.31   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | LiteDB                               | 5.0.21   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Microsoft.NET.Test.Sdk               | 18.0.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Microsoft.NET.Test.Sdk               | 18.5.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Optris.Icons.Avalonia.MaterialDesign | 12.0.6   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | PdfPig                               | 0.1.14   | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 
+ | ReactiveUI                           | 20.4.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | ReactiveUI                           | 23.2.27  | MIT                | https://licenses.nuget.org/MIT                    | 
+ | ReactiveUI.Avalonia                  | 12.0.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | ReactiveUI.SourceGenerators          | 2.6.30   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Serilog                              | 4.3.1    | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 
+ | Serilog.Sinks.Debug                  | 3.0.0    | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 
+ | Serilog.Sinks.File                   | 7.0.0    | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 
+ | SkiaSharp                            | 3.119.2  | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Splat                                | 19.3.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Splat.Serilog                        | 19.3.1   | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Velopack                             | 0.0.1298 | MIT                | https://licenses.nuget.org/MIT                    | 
+ | Xamarin.AndroidX.Core.SplashScreen   | 1.0.1.17 | MIT AND Apache-2.0 | https://licenses.nuget.org/MIT%20AND%20Apache-2.0 | 
+ | xunit                                | 2.9.3    | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 
+ | xunit.runner.visualstudio            | 3.1.5    | Apache-2.0         | https://licenses.nuget.org/Apache-2.0             | 

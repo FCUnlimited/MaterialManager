@@ -43,6 +43,8 @@ Eine übersichtliche, erweiterbare und praxisnahe Lösung zur Verwaltung von Mat
 * Jedes Gerät hat seine eigene kleine Datenbank, welche automatisch mit den Anderen synchronisiert wird.
 * Das ermöglicht offline Arbeiten, keine Serverkosten, Synchronisierung durch Syncthing, OneDrive, Dropbox, Nextcloud oder ähnliches
 
+**Und viel mehr** :-)
+
 ## Ziel
 
 MaterialManager soll eine flexible Grundlage für kleine bis mittlere Unternehmen, Werkstätten, Entwickler und technische Teams bieten, die ihre Materialien strukturiert verwalten möchten – ohne unnötige Komplexität oder hohe Lizenzkosten.
